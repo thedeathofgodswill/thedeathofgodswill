@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://file.garden/ad13TXb0ZjieHP5p/wingsilkk.png" width="400">
+  <img src="https://file.garden/axn1q46lGMpdz-Xs/1000045388_optimized_1000.png" width="270">
 </p>
 <div align="center"> "⠀⠀ ࣪⠀⠀𓏵⠀⠀ ׅ　 voidsharing gabriel ultk riako&soulbonder⠀⠀ྀི
 ⠀⠀⠀⠀♰⠀   𓈒  ⠀they⠀ﾉㅤitㅤﾉㅤsheㅤ++ㅤneos   ✙" </div>
